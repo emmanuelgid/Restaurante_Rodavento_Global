@@ -13,6 +13,10 @@ use App\Http\Controllers\EmpleadoController;
 use App\Http\Controllers\LealtadController;
 use App\Http\Controllers\BitacoraController;
 use App\Http\Controllers\Auth\EmpleadoAprobacionController;
+use App\Http\Controllers\PeticionReservacionController;
+
+Route::post('/peticiones-reservacion', [PeticionReservacionController::class, 'store'])
+    ->name('peticiones.reservacion.store');
 
 Route::get('/', function () {
     try {
